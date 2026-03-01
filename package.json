@@ -1,0 +1,13 @@
+{
+  "name": "website-to-pdf",
+  "version": "1.0.0",
+  "description": "Convert any website to PDF",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "puppeteer": "^21.3.8"
+  }
+}
